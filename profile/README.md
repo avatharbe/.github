@@ -27,17 +27,24 @@ Want to see it in action? Visit the [live demo board](https://www.avathar.be/dem
 
 bbGuild supports multiple games through dedicated extensions built on a shared architecture:
 
+Active support
+
 | Game | Repository and features |
 |------|-------------------------|
 | World of Warcraft | [bbguildwow](https://github.com/avatharbe/bbguildwow) — supports Retail, Classic, private servers, and Battle.net API integration |
-| Star Wars: The Old Republic | [bbguildswtor](https://github.com/avatharbe/bbguildswtor) |
 | Final Fantasy XIV | [bbguildffxiv](https://github.com/avatharbe/bbguildffxiv) |
-| Final Fantasy XI | [bbguildffxi](https://github.com/avatharbe/bbguildffxi) |
 | Guild Wars 2 | [bbguildgw2](https://github.com/avatharbe/bbguildgw2) |
+
+Legacy (no API support)
+
+| Game | Repository and features |
+|------|-------------------------|
+| Star Wars: The Old Republic | [bbguildswtor](https://github.com/avatharbe/bbguildswtor) |
 | The Lord of the Rings Online | [bbguildlotro](https://github.com/avatharbe/bbguildlotro) |
 | EverQuest | [bbguildeq](https://github.com/avatharbe/bbguildeq) |
 | EverQuest II | [bbguildeq2](https://github.com/avatharbe/bbguildeq2) |
 | Lineage II | [bbguildlineage2](https://github.com/avatharbe/bbguildlineage2) |
+
 
 ---
 
