@@ -21,8 +21,7 @@ Want to see it in action? Visit the [live demo board](https://www.avathar.be/dem
 | Repository | Description |
 |------------|-------------|
 | [bbGuild](https://github.com/avatharbe/bbguild) | Guild management for phpBB, including rosters, portals, and multi-game support |
-| [bbDKP](https://github.com/avatharbe/bbDKP) | DKP point management for raid loot distribution (in development) |
-| [bbAccounts](https://github.com/avatharbe/bbAccounts) | Double-entry accounting for phpBB, designed for guild banks and raid funds |
+
 
 ### Game extensions
 
@@ -52,7 +51,8 @@ bbGuild supports multiple games through dedicated extensions built on a shared a
 | [QuickReply](https://github.com/avatharbe/QuickReply) | Adds BBCode controls and smilies to the quick-reply editor |
 | [bbTips](https://github.com/avatharbe/bbTips) | Adds Wowhead-style BBCode tooltips for item and spell links |
 | [badge](https://github.com/avatharbe/badge) | Adds concise, consistent shields.io badges to forum posts |
-
+| [bbDKP](https://github.com/avatharbe/bbDKP) | DKP point management for raid loot distribution (in development) |
+| [bbAccounts](https://github.com/avatharbe/bbAccounts) | Double-entry accounting for phpBB, designed for guild banks and raid funds |
 ### Users, ranks, and rewards
 
 | Extension | Description |
